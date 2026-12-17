@@ -1,0 +1,4 @@
+ticket_id,customer_id,created_at,priority,category,channel,status,team,agent,resolution_hours,sla_hours,sentiment
+SAMPLE-001,CUST-100,2026-12-10T09:00:00,high,Technical,email,resolved,North,Agent-01,30,24,negative
+SAMPLE-002,CUST-101,2026-12-10T10:15:00,medium,Billing,web,open,South,Agent-04,0,48,neutral
+SAMPLE-003,CUST-102,2026-12-11T11:30:00,low,Account,chat,closed,General,Agent-08,12,72,positive
